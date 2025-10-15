@@ -2,13 +2,12 @@ package com.etl.main;
 
 import com.etl.extract.APIExtractor;
 import com.etl.extract.ProductAPIExtractor;
-import com.etl.transform.DataTransformer;
 import com.etl.load.DatabaseLoader;
 import com.etl.load.ProductDAO;
-import com.etl.model.UserRecord;
 import com.etl.model.Product;
+import com.etl.model.UserRecord;
+import com.etl.transform.DataTransformer;
 import com.etl.util.TablePrinter;
-
 import java.util.List;
 import java.util.logging.Logger;
 
@@ -58,7 +57,7 @@ public class ETLApp {
             logger.info("ETL + CRUD operations completed!");
 
         } catch (Exception e) {
-            logger.severe("ETL/CRUD process failed: " + e.getMessage());
+            logger.info("ETL/CRUD process failed: " + e.getMessage());
             e.printStackTrace();
         }
     }
